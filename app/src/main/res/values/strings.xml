@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fluent 11 Launcher</string>
+    <string name="media_listener_label">Fluent 11 Media Control</string>
+    <string name="accessibility_service_label">Fluent 11 Task View</string>
+    <string name="accessibility_service_description">Allows the bottom taskbar Task View button to open Android Recent Apps.</string>
+</resources>
